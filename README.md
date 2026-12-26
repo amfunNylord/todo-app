@@ -22,3 +22,12 @@ DB_PASSWORD=
 ```bash
 docker compose up -d
 ```
+
+Тесты:
+
+```bash
+cd backend && npm ci && npm test
+cd ../frontend && npm ci && npm test
+```
+
+Backend-тесты используют Jest + Supertest с моком PostgreSQL, frontend-тесты — Vitest + React Testing Library (jsdom).

@@ -10,8 +10,14 @@ build:
 
 test:
   stage: test
+  image: node:22-alpine
   script:
-    - echo "Testing app"
+    - cd backend
+    - npm ci
+    - npm test
+    - cd ../frontend
+    - npm ci
+    - npm test
 
 deploy:
   stage: deploy
